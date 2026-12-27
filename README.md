@@ -5,6 +5,7 @@ This is the UI for the part of my thermal reciept photobooth. It is made using r
 To run it:
 1. cd my-react-app
 2. npm run dev
+
 I have made it so that to edit the font, background color, or text color, you just need to edit what is in the root in App.css.
 
 To edit the text, there are constants in App.jsx, Timer.jsx, and copiesOption.jsx that can be changed. 
