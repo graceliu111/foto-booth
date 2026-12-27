@@ -1,0 +1,84 @@
+@font-face {
+  font-family: 'myFont';
+  src: url(./assets/Madeonmactrackpad2-Regular.ttf) format('truetype');
+  font-style: normal;
+}
+
+:root {
+  font-family:'Courier New', Courier, monospace;
+  
+}
+
+.h1, h2 {
+  font-weight: 1000;
+  font-size: xx-large;
+  letter-spacing: 2px;
+  padding-bottom: 0px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.btn {
+  background-color: white;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 1000;
+  border-style: dashed 5px;
+  border-radius: 4px;
+  font-size: medium;
+}
+
+.horizontal-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.horizontal-list a {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.photo-option{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.horizontal-list button{
+  background-color: white;
+  border-radius: 4px;
+  padding: 5px;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+.horizontal-list1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.horizontal-list1 a {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.special img{
+  width: 40px;
+  height: 40px;
+}
+
+.photo-option img {
+  width: 100px;
+}
+
