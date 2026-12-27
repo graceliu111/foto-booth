@@ -42,6 +42,6 @@ export const PhotoTimer = ({ onComplete }) => {
         return () => clearTimeout(timeoutId);
     }, [secondsLeft, onComplete]);
 
-    return <div aria-live="polite">{`${secondsLeft}`}</div>;
+    return <div className="countdown" aria-live="polite">{`${secondsLeft}`}</div>;
 }
 
